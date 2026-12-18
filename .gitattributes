@@ -1,0 +1,17 @@
+# Normalize line endings: LF in the working tree too (matches .editorconfig and
+# Prettier, even with core.autocrlf=true); Windows batch files stay CRLF.
+* text=auto eol=lf
+*.sh text eol=lf
+website/.husky/** text eol=lf
+*.bat text eol=crlf
+
+# Treat binary assets as binary (no EOL conversion, no diff noise).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.wav binary
+*.woff binary
+*.woff2 binary

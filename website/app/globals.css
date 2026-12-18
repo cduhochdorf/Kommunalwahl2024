@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  /* Text links: underline in the turquoise accent color, shown on hover only */
+  .link-text {
+    @apply decoration-accent decoration-2 underline-offset-4 hover:underline;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-3 font-medium text-white shadow-sm transition hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 dark:focus:ring-offset-brand-900;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-neutral-300 bg-white px-5 py-3 font-medium text-neutral-900 shadow-sm transition hover:bg-neutral-50 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 dark:border-brand-600 dark:bg-brand-800 dark:text-neutral-100 dark:hover:bg-brand-700 dark:focus:ring-offset-brand-900;
+  }
+  /* Cards used for overview entries, candidates and info boxes */
+  .card {
+    @apply rounded-2xl border-2 border-neutral-300 bg-white shadow-sm dark:border-brand-700 dark:bg-brand-800 dark:shadow-none;
+  }
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+}

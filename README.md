@@ -1,45 +1,58 @@
-\mainpage Willkommen
+# CDU Hochdorf - Kommunalwahl 2024
 
-## Liebe Bürgerinnen und Bürger von Hochdorf,
+Website der **CDU Hochdorf** zur Wahl des Hochdorfer Gemeinderats am 09. Juni 2024
+(Kandidatenvorstellung und Wahlprogramm), gehostet auf GitHub Pages.
 
-am 09. Juni 2024 stehen wichtige Wahlen an, bei denen Sie über die Aufstellung des Hochdorfer Gemeinderats für die nächsten 5 Jahre entscheiden.
+## Struktur
 
-Auf unserem Wahlvorschlag finden Sie engagierte Personen, die mit Hochdorf eng verbunden sind und vielfältige Kenntnisse und Erfahrungen aus den unterschiedlichsten Bereichen mitbringen.
-Sie alle sind bereit, als Gemeinderäte Verantwortung zum Wohle unserer Gemeinde zu übernehmen und im Dialog mit den Bürgerinnen und Bürgern zu handeln.
+```text
+Kommunalwahl2024/
+├── .github/workflows/   # CI: Build & Deploy nach GitHub Pages
+├── website/             # Next.js-Website
+├── docs/                # Coding-Regeln & Anleitungen
+├── install.bat          # Windows-Doppelklick: Dependencies installieren
+├── start.bat            # Windows-Doppelklick: Dev-Server starten
+└── README.md            # ← du bist hier
+```
 
-![](Documentation/img/title.jpg)
+Details zur Website: siehe [website/README.md](./website/README.md).
 
-Auf den folgenden Seiten können Sie sich über unsere Kandidaten für den Gemeinderat informieren.
+Inhalte ändern:
 
-Wir bitten alle Bürgerinnen und Bürger, von ihrem Wahlrecht Gebrauch zu machen und uns ihre Stimmen zu geben.
-Die CDU wird auf verschiedenen Plattformen wie Facebook, Instagram und anderen Medien Informationen und Wahlaufrufe zur Verfügung stellen.
+- Stammdaten (Anbieter, Kontakt, Termine, Downloads): [website/lib/site-config.ts](./website/lib/site-config.ts)
+- Kandidaten: [website/lib/candidates.ts](./website/lib/candidates.ts)
+- Wahlprogramm (Rückblick und TOP 1-8): [website/lib/program.ts](./website/lib/program.ts)
 
-## So wählen Sie richtig:
+## Schnellstart (Windows)
 
-![](Documentation/img/richtig_waehlen.jpg)
+`install.bat` doppelklicken (einmalig), dann `start.bat` - öffnet den Dev-Server
+im Browser. Plattformunabhängig: im `website/`-Ordner `npm install` und `npm run dev`.
 
-## Hier können Sie mit uns Ihre Anliegen diskutieren:
+## Live
 
-- Bauernmarkt, am 04.05. und 01.06. ab 09:00 Uhr
-- Kandidatenvorstellung in der Gaststätte Hasenheim, am 16.05. ab 18:00 Uhr
+- GitHub Pages: <https://cduhochdorf.github.io/Kommunalwahl2024/>
 
-Aktuelle Infos und Termine finden Sie auf unserer Website.
+## Downloads
 
-![](Documentation/img/Wahl.jpg)
+Das Wahlprogramm als PDF liegt als Release-Anhang im Repository
+(Release `Wahlprogramm2024`) und wird von der Website dorthin verlinkt:
 
-### Inhalt
+- <https://github.com/cduhochdorf/Kommunalwahl2024/releases/download/Wahlprogramm2024/CDU-Hochdorf-Wahlprogramm2024.pdf>
 
-- [Kandidatenvorstellung](Kandidaten.md)
-- [Rückblick](Thema00.md)
-- [TOP 1: Öffentlichkeit & Transparenz](Thema01.md)
-- [TOP 2: Baugebiet und Quartiersentwicklung](Thema02.md)
-- [TOP 3: Talbachrenaturierung und Hochwasserschutz](Thema03.md)
-- [TOP 4: Energieversorgung](Thema04.md)
-- [TOP 5: Schule und Schulentwicklung](Thema05.md)
-- [TOP 6: Digitalisierung](Thema06.md)
-- [TOP 7: Finanzen der Gemeinde Hochdorf](Thema07.md)
-- [TOP 8: Bürgerschaftlichen Engagement - Vereinsleben](Thema08.md)
+Zum Anhören gibt es auf den Programmseiten und bei jedem Kandidaten einen
+**Vorlesen**-Button (Sprachausgabe des Browsers, keine Audiodateien).
 
-[Download als PDF](https://github.com/cduhochdorf/Kommunalwahl2024/releases/download/Wahlprogramm2024/CDU-Hochdorf-Wahlprogramm2024.pdf)
+## Nützliche Tools
 
-[Download als mp3](https://github.com/cduhochdorf/Kommunalwahl2024/releases/download/Wahlprogramm2024/CDU-Hochdorf-Wahlprogramm2024.mp3)
+### Bilder für Web komprimieren
+
+Format: **WebP** (Qualität ~80, max. 1200-1600 px lange Seite)
+
+- <https://squoosh.app/editor>
+
+### Performance & SEO prüfen
+
+- <https://pagespeed.web.dev/> - Lighthouse-Score (Performance, SEO, A11y)
+- <https://search.google.com/test/rich-results> - JSON-LD validieren
+- <https://opengraph.xyz/> - Social-Sharing-Preview
+- <https://validator.w3.org/> - HTML-Validierung

@@ -1,7 +1,0 @@
-# General
-pip==24.2
-requests==2.32.3
-packaging==24.1
-
-# Dokumentation
-astunparse==1.6.3
